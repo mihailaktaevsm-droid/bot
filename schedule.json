@@ -2,7 +2,7 @@
  "group": "Э5-11/6",
  "uuid": "fdcc10a2-2cea-11f1-a2a8-005056aae53e",
  "title": "Э5-11/6",
- "fetchedAt": "2026-11-29T11:55:54Z",
+ "fetchedAt": "2026-11-30T13:39:14Z",
  "raw": {
   "data": {
    "link": "https://lks.bmstu.ru/lks-back/srv/v2/ics/fdcc10a2-2cea-11f1-a2a8-005056aae53e",
@@ -1164,6 +1164,6 @@
     }
    ]
   },
-  "date": "2026-11-29T14:16:50.492+03:00"
+  "date": "2026-11-30T15:36:00.896+03:00"
  }
 }
